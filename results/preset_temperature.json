@@ -1,0 +1,30 @@
+{
+ "axis 1": {
+  "mrad per 10 K": {
+   "median": -0.2640653763791741,
+   "n": 140
+  },
+  "shift after a year": {
+   "median": 0.929258306198723,
+   "n": 129
+  },
+  "same, within 4 K": {
+   "median": 0.9503028128551402,
+   "n": 124
+  }
+ },
+ "axis 2": {
+  "mrad per 10 K": {
+   "median": 0.006961422671362735,
+   "n": 140
+  },
+  "shift after a year": {
+   "median": 0.6263675519293518,
+   "n": 129
+  },
+  "same, within 4 K": {
+   "median": 0.6838149422368294,
+   "n": 124
+  }
+ }
+}
